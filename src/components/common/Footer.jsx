@@ -89,8 +89,8 @@ const Footer = () => {
             <ul className="footer-list">
               <li><Link to="/">Home</Link></li>
               <li><Link to="/products">Products</Link></li>
-              <li><Link to="/products">Categories</Link></li>
               <li><Link to="/about">About Us</Link></li>
+              <li><Link to="/blog">Blog</Link></li>
               <li><Link to="/contact">Contact Us</Link></li>
               <li><Link to="/cart">Cart</Link></li>
             </ul>
